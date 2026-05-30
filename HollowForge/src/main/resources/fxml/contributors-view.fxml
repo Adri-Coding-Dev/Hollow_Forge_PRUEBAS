@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.control.ProgressIndicator?>
+
+<StackPane fx:id="root" xmlns="http://javafx.com/javafx/1"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="dev.hollowforge.presentation.fxml.ContributorsController">
+    <ScrollPane fx:id="scrollPane" fitToWidth="true" vbarPolicy="AS_NEEDED" hbarPolicy="NEVER"
+                style="-fx-background: transparent; -fx-background-color: transparent;">
+        <FlowPane fx:id="tarjetasContainer" hgap="25" vgap="25"
+                  alignment="TOP_LEFT" prefWrapLength="1000" />
+    </ScrollPane>
+    <ProgressIndicator fx:id="progressIndicator" visible="true" maxWidth="60" maxHeight="60"
+                       StackPane.alignment="CENTER" />
+</StackPane>

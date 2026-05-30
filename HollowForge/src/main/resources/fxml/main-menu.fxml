@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+
+<StackPane fx:id="root" xmlns="http://javafx.com/javafx/1" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="dev.hollowforge.presentation.fxml.MainMenuController">
+    <VBox fx:id="uiContainer" alignment="TOP_CENTER" style="-fx-background-color: transparent;">
+        <Region fx:id="spacer" prefHeight="350.0" />
+        <VBox fx:id="mainButtons" alignment="CENTER" spacing="15"
+              style="-fx-background-color: transparent; -fx-padding: 20;" />
+        <HBox fx:id="socialBox" alignment="CENTER" spacing="50"
+              style="-fx-padding: 10 0 20 0;" />
+    </VBox>
+</StackPane>

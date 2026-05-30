@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Text?>
+
+<StackPane fx:id="root" xmlns="http://javafx.com/javafx/1"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="dev.hollowforge.presentation.fxml.GameViewController">
+    <StackPane fx:id="gameContent" alignment="CENTER">
+        <Rectangle fx:id="blackRect" fill="black" />
+        <Text fx:id="debugText" fill="white" style="-fx-font-size: 20px;"
+              text="Juego en desarrollo&#10;Presiona ESC para pausa" />
+    </StackPane>
+    <StackPane fx:id="pauseOverlay" visible="false" StackPane.alignment="CENTER" />
+</StackPane>

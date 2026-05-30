@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.layout.HBox?>
+
+<StackPane fx:id="root" alignment="CENTER" xmlns="http://javafx.com/javafx/1"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="dev.hollowforge.presentation.fxml.OptionsController">
+    <VBox fx:id="contentBox" alignment="CENTER" spacing="12"
+          style="-fx-background-color: transparent;" maxWidth="450" maxHeight="520" minWidth="350" minHeight="420">
+        <Label fx:id="titleLabel" text="OPCIONES" style="-fx-text-fill: #3B2A1F;" />
+        <Label fx:id="volumeLabel" text="Volumen" style="-fx-text-fill: #3B2A1F;" />
+        <StackPane fx:id="sliderContainer" prefWidth="240" prefHeight="40" />
+        <HBox fx:id="buttonBox" alignment="CENTER" spacing="15" />
+    </VBox>
+</StackPane>
